@@ -1,3 +1,6 @@
+from typing import List
+
+
 class Solution:
     def sumAndMultiply(self, s: str, queries: List[List[int]]) -> List[int]:
         res = []

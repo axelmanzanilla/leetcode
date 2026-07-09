@@ -1,4 +1,4 @@
-# 3931. Process String with Special Operations I
+# 3612. Process String with Special Operations I
 Difficulty: Medium
 
 You are given a string `s` consisting of lowercase English letters and the special characters: `*`, `#`, and `%`.

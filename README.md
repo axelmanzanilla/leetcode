@@ -10,6 +10,7 @@ problems/
   two-sum/
     description.md
     solution.py
+    tests.py
 ```
 
 ## Conventions
@@ -17,8 +18,26 @@ problems/
 - Use the problem slug as the directory name.
 - Store the readable problem statement in `description.md`.
 - Store the Python solution in `solution.py`.
+- Store local sample tests in `tests.py`.
 - Use the public LeetCode ID in descriptions, also known as
   `questionFrontendId` in the LeetCode API.
+
+## Running Solutions
+
+Each `solution.py` should remain compatible with LeetCode. Local tests live in
+the same problem directory as `tests.py`.
+
+Run a problem's tests directly with Python:
+
+```bash
+python3 problems/two-sum/tests.py
+```
+
+Successful runs print:
+
+```text
+All tests passed.
+```
 
 ## Fetching Descriptions
 
@@ -29,10 +48,10 @@ Use `get_leetcode_description.py` to save a problem statement from LeetCode:
 ```
 
 The script accepts only the problem slug and writes a Markdown file in the
-current directory:
+matching problem directory:
 
 ```text
-two-sum.md
+problems/two-sum/description.md
 ```
 
 The LeetCode API returns the statement as HTML. This repository stores the

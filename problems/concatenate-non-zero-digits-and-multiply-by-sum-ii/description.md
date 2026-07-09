@@ -1,4 +1,4 @@
-# 4136. Concatenate Non-Zero Digits and Multiply by Sum II
+# 3756. Concatenate Non-Zero Digits and Multiply by Sum II
 Difficulty: Medium
 
 You are given a string `s` of length `m` consisting of digits. You are also given a 2D integer array `queries`, where `queries[i] = [l_i, r_i]`.

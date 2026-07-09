@@ -5,6 +5,7 @@ import re
 import sys
 import urllib.request
 from html.parser import HTMLParser
+from pathlib import Path
 
 
 QUERY = """
@@ -101,7 +102,9 @@ def main():
         f'Difficulty: {question["difficulty"]}\n\n'
         f'{to_markdown(question["content"])}\n'
     )
-    with open(f"{slug}.md", "w", encoding="utf-8") as file:
+    path = Path("problems") / slug / "description.md"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("w", encoding="utf-8") as file:
         file.write(markdown)
 
 
