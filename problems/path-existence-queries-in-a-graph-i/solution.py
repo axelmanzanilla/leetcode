@@ -1,6 +1,5 @@
-from typing import List
-
-
 class Solution:
-    def pathExistenceQueries(self, n: int, nums: List[int], maxDiff: int, queries: List[List[int]]) -> List[bool]:
+    def pathExistenceQueries(
+        self, n: int, nums: list[int], maxDiff: int, queries: list[list[int]]
+    ) -> list[bool]:
         pass

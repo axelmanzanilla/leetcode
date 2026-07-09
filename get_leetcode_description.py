@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/usr/bin/env python3)
 import html
 import json
 import re
@@ -6,7 +6,6 @@ import sys
 import urllib.request
 from html.parser import HTMLParser
 from pathlib import Path
-
 
 QUERY = """
 query questionData($titleSlug: String!) {
@@ -98,9 +97,9 @@ def main():
     slug = sys.argv[1].strip().strip("/")
     question = fetch(slug)
     markdown = (
-        f'# {question["questionFrontendId"]}. {question["title"]}\n'
-        f'Difficulty: {question["difficulty"]}\n\n'
-        f'{to_markdown(question["content"])}\n'
+        f"# {question['questionFrontendId']}. {question['title']}\n"
+        f"Difficulty: {question['difficulty']}\n\n"
+        f"{to_markdown(question['content'])}\n"
     )
     path = Path("problems") / slug / "description.md"
     path.parent.mkdir(parents=True, exist_ok=True)

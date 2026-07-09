@@ -39,6 +39,22 @@ Successful runs print:
 All tests passed.
 ```
 
+## Linting
+
+This repository uses Ruff for Python linting and formatting.
+
+Run lint checks:
+
+```bash
+ruff check .
+```
+
+Format Python files:
+
+```bash
+ruff format .
+```
+
 ## Fetching Descriptions
 
 Use `get_leetcode_description.py` to save a problem statement from LeetCode:

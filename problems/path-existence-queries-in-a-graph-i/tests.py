@@ -1,10 +1,9 @@
 from solution import Solution
 
-
 if __name__ == "__main__":
     solution = Solution()
     tests = [
-        (2, [1, 3], 1, [[0, 0],[0, 1]], [True, False]),
+        (2, [1, 3], 1, [[0, 0], [0, 1]], [True, False]),
         (4, [2, 5, 6, 8], 2, [[0, 1], [0, 2], [1, 3], [2, 3]], [False, False, True, True]),
     ]
 
